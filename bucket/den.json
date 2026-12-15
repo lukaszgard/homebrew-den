@@ -1,0 +1,22 @@
+{
+    "version": "1.14.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lukaszgard/den/releases/download/v1.14.0/den_1.14.0_windows_amd64.zip",
+            "bin": [
+                "den.exe"
+            ],
+            "hash": "0d11f11ef5fd04da18548bb52ced87b7d5c8fb3a7a4c0621dcbb99c9ae3adf12"
+        },
+        "arm64": {
+            "url": "https://github.com/lukaszgard/den/releases/download/v1.14.0/den_1.14.0_windows_arm64.zip",
+            "bin": [
+                "den.exe"
+            ],
+            "hash": "95fc81db3129164730c1d112e69cda88967fda72dd060439f64fe94ea8d1b399"
+        }
+    },
+    "homepage": "https://github.com/lukaszgard/den",
+    "license": "Apache-2.0",
+    "description": "Tunnels, IAM tokens and runbooks for private AWS data stores, in one TUI"
+}
