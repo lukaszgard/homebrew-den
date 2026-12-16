@@ -1,19 +1,19 @@
 {
-    "version": "1.14.0",
+    "version": "1.14.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lukaszgard/den/releases/download/v1.14.0/den_1.14.0_windows_amd64.zip",
+            "url": "https://github.com/lukaszgard/den/releases/download/v1.14.1/den_1.14.1_windows_amd64.zip",
             "bin": [
                 "den.exe"
             ],
-            "hash": "0d11f11ef5fd04da18548bb52ced87b7d5c8fb3a7a4c0621dcbb99c9ae3adf12"
+            "hash": "55b8e0c14b1c0b243ba66e2b57d2a2e64a337227d5000bcb6618f7b869bae14d"
         },
         "arm64": {
-            "url": "https://github.com/lukaszgard/den/releases/download/v1.14.0/den_1.14.0_windows_arm64.zip",
+            "url": "https://github.com/lukaszgard/den/releases/download/v1.14.1/den_1.14.1_windows_arm64.zip",
             "bin": [
                 "den.exe"
             ],
-            "hash": "95fc81db3129164730c1d112e69cda88967fda72dd060439f64fe94ea8d1b399"
+            "hash": "8609713e619d0a451b8eac6ab4aebefa036fe3d653b7e274f823065dec00f09c"
         }
     },
     "homepage": "https://github.com/lukaszgard/den",
